@@ -20,6 +20,7 @@ const nextInshore = regattas.find(r => r.data.track === 'inshore');
     <div class="slide slide-2" aria-hidden="true"></div>
     <div class="slide slide-3" aria-hidden="true"></div>
     <div class="slide slide-4" aria-hidden="true"></div>
+    <div class="slide slide-5" aria-hidden="true"></div>
     <div class="hero-overlay"></div>
     <div class="hero-content">
       <h1 class="font-neuropol">Stratos</h1>
@@ -102,30 +103,36 @@ const nextInshore = regattas.find(r => r.data.track === 'inshore');
 
   .slide-1 {
     background-image: url('/images/Stratos_1.jpg');
-    animation: crossfade4 40s ease-in-out infinite;
+    animation: crossfade5 50s ease-in-out infinite;
   }
 
   .slide-2 {
     background-image: url('/images/Stratos_2.jpg');
-    animation: crossfade4 40s ease-in-out infinite;
-    animation-delay: -30s;
+    animation: crossfade5 50s ease-in-out infinite;
+    animation-delay: -40s;
   }
 
   .slide-3 {
     background-image: url('/images/Stratos_3.jpg');
-    animation: crossfade4 40s ease-in-out infinite;
-    animation-delay: -20s;
+    animation: crossfade5 50s ease-in-out infinite;
+    animation-delay: -30s;
   }
 
   .slide-4 {
     background-image: url('/images/Stratos_4.jpg');
-    animation: crossfade4 40s ease-in-out infinite;
+    animation: crossfade5 50s ease-in-out infinite;
+    animation-delay: -20s;
+  }
+
+  .slide-5 {
+    background-image: url('/images/Stratos_5.jpg');
+    animation: crossfade5 50s ease-in-out infinite;
     animation-delay: -10s;
   }
 
-  @keyframes crossfade4 {
-    0%, 20%  { opacity: 1; }
-    25%, 95% { opacity: 0; }
+  @keyframes crossfade5 {
+    0%, 16%  { opacity: 1; }
+    20%, 96% { opacity: 0; }
     100%     { opacity: 1; }
   }
 
