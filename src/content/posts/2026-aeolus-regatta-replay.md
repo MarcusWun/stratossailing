@@ -1,5 +1,5 @@
 ---
-title: "I built my own race-replay system because Expedition is expensive and I am stubborn"
+title: "I built my own race-replay system because I am stubborn"
 date: 2026-11-15
 draft: false
 ---
