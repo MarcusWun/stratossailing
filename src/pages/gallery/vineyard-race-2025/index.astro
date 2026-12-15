@@ -1,0 +1,19 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Carousel from '../../../components/Carousel.astro';
+
+const slides = [
+  { src: '/images/vineyard-race-2025/001.jpg', caption: 'Stratos downwind on the A2 — Long Island Sound' },
+  { src: '/images/vineyard-race-2025/002.jpg', caption: 'Reaching away from the fleet on the blue kite' },
+  { src: '/images/vineyard-race-2025/003.jpg', caption: 'Stratos, USA 15833 — kite up, boat behind, fleet spread across the Sound' },
+  { src: '/images/vineyard-race-2025/004.jpg', caption: 'Upwind in building breeze — two up, boat moving well' },
+  { src: '/images/vineyard-race-2025/005.jpg', caption: 'Stratos backlit — full main and staysail, strong afternoon light' },
+  { src: '/images/vineyard-race-2025/006.jpg', caption: 'Stratos on starboard tack — Vineyard Race 2025' },
+];
+---
+<Base title="Vineyard Race 2025 — Gallery">
+  <a href="/gallery/" class="text-sm text-gray-400 hover:underline mb-4 inline-block">&larr; Gallery</a>
+  <h1 class="text-2xl font-bold mb-2">Vineyard Race 2025</h1>
+  <p class="text-sm text-gray-500 mb-6 max-w-2xl">The Vineyard Race is an offshore distance race starting from Stamford, CT and covering roughly 238 nautical miles around Martha's Vineyard and back. Stratos raced double-handed in 2025.</p>
+  <Carousel id="vineyardrace2025" slides={slides} />
+</Base>
